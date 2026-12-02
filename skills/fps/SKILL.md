@@ -48,5 +48,6 @@ These are separate skills. Offer one when it fits. They are not playbook steps (
 | `sharpen` | A task feels vague or too small. |
 | `eli5`, `clear-explanation` | Someone needs a topic or a finished document explained. |
 | `handoff` | The chat gets long. Continue in a fresh chat. |
+| `reflect` | At the end of a chat with corrections. Turn the lessons into edits on the skills you used. |
 | `escalation` | Stuck after a second try. Send the session to the consultant. |
 | `process-exploration` | Someone wants to rethink a process, not document it as it is. |

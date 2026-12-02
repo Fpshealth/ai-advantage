@@ -8,6 +8,11 @@ version control, if any.
 > non-git distribution), so there is no manual bump. The version headings below are human
 > release notes / milestones, not the installed version string.
 
+## [1.8.0] — Reflect in the catalogue
+- Added pstack's `reflect`, copied unchanged with its two scripts (MIT, see `LICENSE-pstack`).
+  It reads the chat for corrections and proposes edits to the skills used, and waits for approval.
+- `fps` offers it at the end of a chat with corrections.
+
 ## [1.7.0] — Reframe in the catalogue
 - Added pstack's `reframe`, copied unchanged (MIT, see `LICENSE-pstack` in the folder). It is one of
   the three alignment skills in the workshop, next to `sharpen` and `in-your-own-words`.
