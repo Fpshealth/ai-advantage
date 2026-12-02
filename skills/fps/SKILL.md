@@ -44,6 +44,7 @@ These are separate skills. Offer one when it fits. They are not playbook steps (
 | Skill | When |
 |---|---|
 | `in-your-own-words` | Before any larger task, so Claude restates the goal first. Fewer rounds, fewer tokens. |
+| `reframe` | You lack the expert words for the topic. Learn them before you ask. |
 | `sharpen` | A task feels vague or too small. |
 | `eli5`, `clear-explanation` | Someone needs a topic or a finished document explained. |
 | `handoff` | The chat gets long. Continue in a fresh chat. |

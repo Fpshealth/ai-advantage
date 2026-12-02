@@ -31,6 +31,7 @@ every handoff so nothing quietly drifts.
 | **Process Exploration** | **Rethink** a process instead of just capturing it: from a rough idea to a clear target picture, every step questioned, tagged for AI-readiness at the end. | *"Explore a process"*, *"rethink this process"*, *"design the target process"* |
 | **Clear Explanation** | Explain a system, process or decision from your own files so a new colleague can explain it, use it and see when it breaks. Builds an HTML page, then checks it with a format script and a fresh reader. | Starts only when you pick it from the `/` menu |
 | **Sharpen** | Make a task deeper, not bigger, then rewrite the prompt. | *"/sharpen"* |
+| **Reframe** | Learn the expert words for what you are working on, then Claude rewrites your description with them. | *"/reframe"* |
 | **In Your Own Words** | Claude restates your goals and the problem you are solving, so you can check it understood. | *"/in-your-own-words"* |
 | **Escalation** | Stuck? Send the whole session to your consultant in two clicks. | *"Escalate"* |
 
