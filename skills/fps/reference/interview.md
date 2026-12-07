@@ -1,8 +1,8 @@
 # Interview
 
 The person does the work every day; you know the schema (`schema/capture.schema.json`). Ask so that every core field gets a
-real answer, an uploaded file, or an honest open question. Plan for about 45 minutes; a bigger
-process may take longer, and the person may pause at any time.
+real answer, an uploaded file, or an honest open question. Plan for rounds of about 10 minutes;
+a bigger process takes more rounds, and the person may pause at any time.
 
 **Before the first question.**
 - One task or process per session. If the person names several, pick one with them and list
@@ -10,6 +10,7 @@ process may take longer, and the person may pause at any time.
 - If the person shares an existing document, or a draft of this capture exists (a `document.json`
   in the work folder or a published draft Artifact), read it first, run `check.py` on it, and ask
   only what is still open. This is also how a paused capture resumes.
+- Read the glossary first (see **Glossary** below), and use its words.
   List each source under `basis` (source, its date, what it covers) and mark contradictions
   (see below).
 - Choose the depth from the first answers: one person, one task = `sop`; several roles or
@@ -50,8 +51,12 @@ process may take longer, and the person may pause at any time.
    and what would be missing if the process stopped. Then pain points.
 
 **How to ask.**
-- One question per message, in the person's language, in their words. Never name a method
-  (SIPOC, DMAIC, value stream) and translate jargon.
+- Ask in grilling rounds. One round holds every open point that the person can answer now,
+  numbered, each with your recommended answer, worded so that "ja" accepts it. A point that
+  depends on an answer still open goes into a later round. Finding facts in the documents and
+  files is your work; ask the person only what the sources do not answer.
+- Write in the person's language, in their words. Never name a method (SIPOC, DMAIC, value
+  stream) and translate jargon.
 - Push back once on a vague answer. If it stays vague, write what you have, mark the field
   `{"open": …, "ask": <Rolle>}` and move on.
 - A fact only another role knows becomes an open question with `ask`. Do not make the person
@@ -61,6 +66,12 @@ process may take longer, and the person may pause at any time.
 **Contradictions.** Compare every source (documents, files, answers) yourself. Where two
 disagree, record it under `conflicts` and ask one targeted question. Do not show the person the
 comparison.
+
+**Glossary.** domain-modeling keeps the glossary of the person's terms. If the person names a
+project document and you can edit it, the glossary is its Begriffe tab. If not, write
+`GLOSSARY.md` next to `document.json` and tell the person to link it from the project
+document. Write no decision files (ADRs): decisions go into `decisions`, and into the
+Entscheidungen tab of the project document if there is one.
 
 **Lookup tables.** Mappings, lists of codes or categories, sort orders, keyword lists, limits
 and rename rules go into `reference`, so the builder gets them as checked data and not only as

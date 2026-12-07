@@ -6,13 +6,17 @@ facts, `schema/capture.schema.json`) and `capture.html` (the page around them).
 
 1. **Frame.** Confirm the one task or process. Look for a draft: a `document.json` in the work
    folder, a published draft Artifact, or an old SOP or process document the person shares. If
-   one exists, read it and run step 3 on it first, so you ask only what is open. Choose the depth
-   and say which you chose.
-2. **Interview.** Follow `reference/interview.md`. Describe what actually happens, not the ideal.
+   one exists, read it and run step 3 on it first, so you ask only what is open. Before the first
+   question, fill every field that the documents and files answer, and list it in `inferred`.
+   Choose the depth and say which you chose.
+2. **Interview.** Call the Skill tool twice, for "grilling" and "domain-modeling". Ask in
+   grilling rounds and keep the glossary as `reference/interview.md` says. The interview guide
+   sets what to ask. Describe what actually happens, not the ideal.
    Write every answer into `document.json` as you go. Ask for one real input file, one real
    output file and a screenshot at each key step.
 3. **Check the core.** `python3 <skill-folder>/scripts/check.py document.json`. On exit 1, ask
-   the listed questions one at a time, update `document.json`, and run it again until exit 0.
+   the listed questions that the person can answer as the next grilling round, update
+   `document.json`, and run it again until exit 0.
 4. **Draw the picture.** Prozessdokumentation: write an editable draw.io swimlane,
    `ablauf.drawio`, next to `document.json`: one lane per role, one box per step with its number,
    one labelled arrow per handoff. Follow `reference/drawio-patterns.md`. Set `picture.drawio` to

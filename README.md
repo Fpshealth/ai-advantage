@@ -33,6 +33,7 @@ every handoff so nothing quietly drifts.
 | **Sharpen** | Make a task deeper, not bigger, then rewrite the prompt. | *"/sharpen"* |
 | **Reframe** | Learn the expert words for what you are working on, then Claude rewrites your description with them. | *"/reframe"* |
 | **In Your Own Words** | Claude restates your goals and the problem you are solving, so you can check it understood. | *"/in-your-own-words"* |
+| **Grilling**, **Domain Modeling** | From Matt Pocock's skills. `/fps` uses them for its interview: questions in short rounds, each with a suggested answer, and a glossary of your terms. You can also start them yourself to stress-test a plan. | *"Grill me on this plan"* |
 | **Reflect** | At the end of a chat: Claude collects what you had to correct and proposes edits to the skills you used. Nothing changes before you approve. | *"/reflect"* |
 | **Escalation** | Stuck? Send the whole session to your consultant in two clicks. | *"Escalate"* |
 
