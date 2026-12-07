@@ -8,6 +8,17 @@ version control, if any.
 > non-git distribution), so there is no manual bump. The version headings below are human
 > release notes / milestones, not the installed version string.
 
+## [1.9.0] — Grilling and domain-modeling in /fps
+- Added Matt Pocock's `grilling` and `domain-modeling`, copied unchanged (MIT, see
+  `LICENSE-mattpocock` in each folder).
+- `fps` "Ablauf dokumentieren": Claude first fills every field the documents and files answer.
+  Then the interview runs in grilling rounds: all open points the person can answer now, numbered,
+  each with a recommended answer that "ja" accepts. The completeness check feeds the next round.
+  Before: one question per message, about 45 minutes in one sitting.
+- domain-modeling keeps the glossary in the Begriffe tab of the project document (fallback:
+  `GLOSSARY.md` next to `document.json`). No ADR files: decisions stay in `decisions` and in the
+  project document's Entscheidungen tab.
+
 ## [1.8.0] — Reflect in the catalogue
 - Added pstack's `reflect`, copied unchanged with its two scripts (MIT, see `LICENSE-pstack`).
   It reads the chat for corrections and proposes edits to the skills used, and waits for approval.
